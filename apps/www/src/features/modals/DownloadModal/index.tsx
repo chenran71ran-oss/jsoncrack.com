@@ -76,11 +76,11 @@ export const DownloadModal = ({ opened, onClose }: ModalProps) => {
 
   const clipboardImage = async () => {
     try {
-      toast.loading("Copying to clipboard...", { id: "toastClipboard" });
+      toast.loading("正在复制到剪贴板…", { id: "toastClipboard" });
 
       const imageElement = getExportElement();
       if (!imageElement) {
-        toast.error("Canvas not found.");
+        toast.error("未找到画布。");
         return;
       }
       const imageOptions = {
@@ -99,15 +99,15 @@ export const DownloadModal = ({ opened, onClose }: ModalProps) => {
         }),
       ]);
 
-      toast.success("Copied to clipboard");
+      toast.success("已复制到剪贴板");
       gaEvent("clipboard_img");
     } catch (error) {
       if (error instanceof Error && error.name === "NotAllowedError") {
         toast.error(
-          "Clipboard write permission denied. Please allow clipboard access in your browser settings."
+          "浏览器已阻止写入剪贴板，请在浏览器设置中允许访问。"
         );
       } else {
-        toast.error("Failed to copy to clipboard");
+        toast.error("无法复制到剪贴板");
       }
     } finally {
       toast.dismiss("toastClipboard");
@@ -117,11 +117,11 @@ export const DownloadModal = ({ opened, onClose }: ModalProps) => {
 
   const exportAsImage = async () => {
     try {
-      toast.loading("Downloading...", { id: "toastDownload" });
+      toast.loading("正在下载…", { id: "toastDownload" });
 
       const imageElement = getExportElement();
       if (!imageElement) {
-        toast.error("Canvas not found.");
+        toast.error("未找到画布。");
         return;
       }
       const imageOptions = {
@@ -135,7 +135,7 @@ export const DownloadModal = ({ opened, onClose }: ModalProps) => {
       downloadURI(dataURI, `${fileDetails.filename}.${extension}`);
       gaEvent("download_img", { label: extension });
     } catch {
-      toast.error("Failed to download image!");
+      toast.error("图片下载失败。");
     } finally {
       toast.dismiss("toastDownload");
       onClose();
@@ -146,9 +146,9 @@ export const DownloadModal = ({ opened, onClose }: ModalProps) => {
     setFileDetails({ ...fileDetails, [key]: value });
 
   return (
-    <Modal opened={opened} onClose={onClose} title="Download Image" centered>
+    <Modal opened={opened} onClose={onClose} title="导出图片" centered>
       <TextInput
-        label="File Name"
+        label="文件名"
         value={fileDetails.filename}
         onChange={e => updateDetails("filename", e.target.value)}
         mb="lg"
@@ -165,7 +165,7 @@ export const DownloadModal = ({ opened, onClose }: ModalProps) => {
         mb="lg"
       />
       <ColorInput
-        label="Background Color"
+        label="背景颜色"
         value={fileDetails.backgroundColor}
         onChange={color => updateDetails("backgroundColor", color)}
         withEyeDropper={false}
@@ -182,10 +182,10 @@ export const DownloadModal = ({ opened, onClose }: ModalProps) => {
       <Divider my="xs" />
       <Group justify="right">
         <Button leftSection={<FiCopy />} onClick={clipboardImage}>
-          Clipboard
+          复制到剪贴板
         </Button>
         <Button color="green" leftSection={<FiDownload />} onClick={exportAsImage}>
-          Download
+          下载
         </Button>
       </Group>
     </Modal>

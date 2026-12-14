@@ -1,42 +1,42 @@
 [
   {
-    "title": "What is JSON Crack and what does it do?",
-    "content": "JSON Crack is an online JSON viewer tool designed to visualize and analyze various data formats, including JSON, YAML, CSV, XML and more. It transforms complex data into intuitive graphs and tree views, making it ideal for developers, data analysts, and anyone working with structured data."
+    "title": "JSON Crack 可以做什么？",
+    "content": "JSON Crack 是一款在线数据查看器，能将 JSON、YAML、CSV、XML 等结构化数据绘制成交互式关系图或树形视图。"
   },
   {
-    "title": "How is it different than traditional JSON viewers?",
-    "content": "While traditional JSON Viewers and JSON formatters only allow you to work with raw data on text editors, JSON Crack offers a unique visual representation of your data, making it easier to understand and analyze complex data structures. It provides a tree view and graph view to help you visualize your data in different ways."
+    "title": "它和普通的 JSON 查看器有什么区别？",
+    "content": "除了查看和格式化文本，你还可以切换到关系图或树形视图，沿着分支查看字段之间的层级关系。"
   },
   {
-    "title": "Is JSON Crack free?",
-    "content": "Yes, JSON Crack is a free-forever open source online tool. For advanced features you may use ToDiagram.com"
+    "title": "JSON Crack 免费吗？",
+    "content": "JSON Crack 是免费开源工具。需要更多高级功能时，可以使用 ToDiagram.com。"
   },
   {
-    "title": "Is my data secure?",
-    "content": "Yes. When you paste or import your data into the editor, it's processed only on your browser to create the visualization without going into our servers."
+    "title": "数据在哪里处理？",
+    "content": "粘贴或导入的数据由浏览器在本地解析和绘制。选择在 ToDiagram 中打开时，当前数据会发送至该服务。"
   },
   {
-    "title": "Can I convert JSON to other formats using JSON Crack?",
-    "content": "Yes, JSON Crack offers robust data conversion capabilities. You can easily convert JSON to YAML, XML to JSON, CSV to JSON and other popular formats."
+    "title": "能将 JSON 转为其他格式吗？",
+    "content": "可以。使用编辑器上方的格式菜单即可转换，例如将 JSON 转为 YAML，或将 XML、CSV 转为 JSON。"
   },
   {
-    "title": "What kind of data formats are supported?",
-    "content": "A wide range of data formats are supported including JSON, YAML, XML, and CSV."
+    "title": "支持哪些数据格式？",
+    "content": "支持 JSON、YAML、XML 和 CSV。"
   },
   {
-    "title": "What size of data can I visualize?",
-    "content": "It supports approximately 300 KB. It might vary depending on the complexity of the data and your hardware."
+    "title": "文件可以有多大？",
+    "content": "建议在 300 KB 左右，具体取决于数据的复杂程度和设备性能。"
   },
   {
-    "title": "Can I export the generated graphs?",
-    "content": "Yes, you can export the generated graphs as PNG, JPEG, or SVG files."
+    "title": "可以导出图表吗？",
+    "content": "可以。点击画布下方的导出图片按钮，选择 PNG、JPEG 或 SVG 格式后下载。"
   },
   {
-    "title": "How to use VS Code extension?",
-    "content": "You can use the VS Code extension to visualize JSON data directly in your editor. Install the extension from the VS Code marketplace and follow the instructions at extension's page."
+    "title": "如何使用 VS Code 扩展？",
+    "content": "从 VS Code 扩展市场安装 JSON Crack，按照扩展详情页的说明就能在编辑器内查看 JSON 关系图。"
   },
   {
-    "title": "I've previously subscribed to the premium plan, where did it go?",
-    "content": "We have moved the premium features to ToDiagram.com. You can use the same credentials to access the premium features or manage your subscription."
+    "title": "之前的高级版订阅在哪里管理？",
+    "content": "高级功能已迁移至 ToDiagram.com。使用原账号登录即可使用高级功能或管理订阅。"
   }
 ]

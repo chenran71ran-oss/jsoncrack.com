@@ -25,55 +25,55 @@ interface FeatureItem {
 
 const features: FeatureItem[] = [
   {
-    title: "JSON Visualizer",
+    title: "JSON 可视化",
     description:
-      "Transform your data into interactive graphs or trees as you type. Supports JSON, YAML, CSV, and XML.",
+      "输入数据，实时生成交互式关系图或树形视图。",
     icon: <FaBolt size={20} />,
     color: "yellow",
   },
   {
-    title: "Convert Data",
+    title: "格式转换",
     description:
-      "Convert JSON to CSV, YAML to JSON, XML to JSON, and more. Our JSON converter supports multiple formats for easy data exchange.",
+      "将 JSON 转为 CSV，或将 YAML、XML 等格式转为 JSON。",
     icon: <TbTransformFilled size={20} />,
     color: "orange",
   },
   {
-    title: "JSON Formatter and JSON Validator",
+    title: "格式化与校验",
     description:
-      "Format and beautify your JSON data to make it more readable. Validate JSON, YAML, and CSV.",
+      "整理 JSON 缩进，检查数据格式并定位错误。",
     icon: <MdOutlineFormatIndentIncrease size={20} />,
     color: "green",
   },
   {
-    title: "Generate Code/Types",
-    description: "Generate TypeScript interface, Golang structs, Rust serde, JSON Schema and more.",
+    title: "生成类型定义",
+    description: "从数据生成 TypeScript 接口、Go 结构体或 Rust 类型。",
     icon: <MdOutlineGeneratingTokens size={20} />,
     color: "grape",
   },
   {
-    title: "JSON Schema Generator",
+    title: "生成 JSON Schema",
     description:
-      "Validate JSON Schema, create mock data, and generate JSON Schema from various data formats like JSON, YAML, XML, and CSV.",
+      "根据数据生成 JSON Schema，也可用现有规则校验数据。",
     icon: <VscJson size={20} />,
     color: "cyan",
   },
   {
-    title: "Advanced JSON Tools",
-    description: "Decode JWT, randomize data, execute jq (JSON Query), json path commands.",
+    title: "查询与筛选",
+    description: "用 jq 或 JSONPath 筛选数据，查看查询结果。",
     icon: <FaToolbox size={20} />,
     color: "teal.5",
   },
   {
-    title: "Export Image",
+    title: "导出图片",
     description:
-      "Export image of the graphs as PNG, JPEG, or SVG. Share your data visualization with others.",
+      "以 PNG、JPEG 或 SVG 格式保存图表，方便分享。",
     icon: <IoImages size={20} />,
     color: "blue.4",
   },
   {
-    title: "Secure",
-    description: "Your data is never stored on our servers. Everything happens on your device.",
+    title: "本地处理",
+    description: "编辑器在浏览器中解析数据并绘制图表。",
     icon: <IoShieldCheckmark size={20} />,
     color: "gray",
   },
@@ -93,7 +93,7 @@ export const Features = () => {
             bg="blue.0"
             size="lg"
           >
-            Features
+            功能
           </Badge>
         </Center>
         <Title
@@ -109,7 +109,7 @@ export const Features = () => {
           mb={15}
           style={{ textAlign: "center" }}
         >
-          Explore Your Data Visually
+          从图中探索数据
         </Title>
         <Title
           order={3}
@@ -122,7 +122,7 @@ export const Features = () => {
           fz={{ base: 16, sm: 18 }}
           w={{ base: "100%", xs: "80%", sm: "60%", md: "40%" }}
         >
-          All in one tool for JSON, YAML, CSV, and XML.
+          支持 JSON、YAML、CSV 和 XML。
         </Title>
 
         <SimpleGrid

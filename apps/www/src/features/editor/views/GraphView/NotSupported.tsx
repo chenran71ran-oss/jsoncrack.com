@@ -97,10 +97,10 @@ const ShiningButton = styled.div`
 `;
 
 const FEATURES = [
-  "Unlimited diagram size",
-  "Compare data side by side",
-  "Edit data directly on graph",
-  "AI-powered data filter",
+  "图表大小不限",
+  "并排比较数据",
+  "直接在图中编辑数据",
+  "使用 AI 筛选数据",
 ];
 
 export const NotSupported = () => {
@@ -128,13 +128,13 @@ export const NotSupported = () => {
         <Stack align="center" gap="md">
           <Image src="https://todiagram.com/logo.svg" alt="ToDiagram" w={48} h={48} />
           <Badge variant="light" color="teal" size="sm" radius="sm">
-            Upgrade Required
+            需要升级
           </Badge>
           <Text fz="24" fw={700} c={darkmodeEnabled ? "white" : "dark"} ta="center" lh={1.2}>
-            Your diagram is too large
+            图表过大
           </Text>
           <Text ta="center" size="sm" c="dimmed" maw="360" lh={1.5}>
-            JSON Crack can&apos;t render this file.{" "}
+            JSON Crack 无法绘制这份文件。可用{" "}
             <Anchor
               inherit
               c="teal"
@@ -145,7 +145,7 @@ export const NotSupported = () => {
             >
               ToDiagram
             </Anchor>{" "}
-            handles large datasets with ease.
+            处理大型数据集。
           </Text>
           <List
             spacing="xs"
@@ -173,7 +173,7 @@ export const NotSupported = () => {
               color="teal"
               radius="md"
             >
-              Continue with ToDiagram &rarr;
+              在 ToDiagram 中继续 &rarr;
             </Button>
           </ShiningButton>
         </Stack>

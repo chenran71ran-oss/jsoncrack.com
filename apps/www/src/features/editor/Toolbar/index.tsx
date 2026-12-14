@@ -34,7 +34,7 @@ const StyledTools = styled.div`
 function fullscreenBrowser() {
   if (!document.fullscreenElement) {
     document.documentElement.requestFullscreen().catch(() => {
-      toast.error("Unable to enter fullscreen mode.");
+      toast.error("无法进入全屏模式。");
     });
   } else if (document.exitFullscreen) {
     document.exitFullscreen();
@@ -61,7 +61,7 @@ export const Toolbar = () => {
           rel="noopener"
           target="_blank"
         >
-          <StyledToolElement title="Get Chrome Extension">
+          <StyledToolElement title="安装 Chrome 扩展">
             <FaChrome size="20" />
           </StyledToolElement>
         </Link>
@@ -70,7 +70,7 @@ export const Toolbar = () => {
             <FaGithub size="20" />
           </StyledToolElement>
         </Link>
-        <StyledToolElement title="Fullscreen" onClick={fullscreenBrowser}>
+        <StyledToolElement title="全屏" onClick={fullscreenBrowser}>
           <AiOutlineFullscreen size="20" />
         </StyledToolElement>
       </Group>

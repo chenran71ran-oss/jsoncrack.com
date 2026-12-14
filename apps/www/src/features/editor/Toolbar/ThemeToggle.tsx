@@ -8,7 +8,7 @@ export const ThemeToggle = () => {
 
   return (
     <StyledToolElement
-      title={!darkmodeEnabled ? "Dark Mode" : "Light Mode"}
+      title={!darkmodeEnabled ? "深色模式" : "浅色模式"}
       onClick={() => toggleDarkMode(!darkmodeEnabled)}
     >
       {!darkmodeEnabled ? <FaMoon size="18" /> : <FaSun size="18" />}

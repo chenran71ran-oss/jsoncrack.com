@@ -5,7 +5,7 @@ import { LuShieldCheck } from "react-icons/lu";
 export const SecureInfo = () => {
   return (
     <Tooltip
-      label="Your data is processed locally on your device."
+      label="数据在本机浏览器中处理。"
       fz="xs"
       ta="center"
       maw="200"

@@ -6,6 +6,7 @@ import useConfig from "../../store/useConfig";
 import useFile from "../../store/useFile";
 
 loader.config({
+  "vs/nls": { availableLanguages: { "*": "zh-cn" } },
   paths: {
     vs: "https://unpkg.com/monaco-editor@0.55.1/min/vs",
   },
@@ -17,7 +18,7 @@ const editorOptions: EditorProps["options"] = {
   minimap: { enabled: false },
   stickyScroll: { enabled: false },
   scrollBeyondLastLine: false,
-  placeholder: "Start typing...",
+  placeholder: "在此输入或粘贴数据…",
 };
 
 const TextEditor = () => {
@@ -55,7 +56,7 @@ const TextEditor = () => {
     const beforeunload = (e: BeforeUnloadEvent) => {
       if (getHasChanges()) {
         const confirmationMessage =
-          "Unsaved changes, if you leave before saving  your changes will be lost";
+          "离开此页将丢失未保存的更改。";
 
         (e || window.event).returnValue = confirmationMessage; //Gecko + IE
         return confirmationMessage;

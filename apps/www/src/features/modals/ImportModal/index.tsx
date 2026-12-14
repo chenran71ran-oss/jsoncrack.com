@@ -19,7 +19,7 @@ export const ImportModal = ({ opened, onClose }: ModalProps) => {
     if (url) {
       setFile(null);
 
-      toast.loading("Loading...", { id: "toastFetch" });
+      toast.loading("正在加载…", { id: "toastFetch" });
       gaEvent("fetch_url");
 
       return fetch(url)
@@ -28,7 +28,7 @@ export const ImportModal = ({ opened, onClose }: ModalProps) => {
           setContents({ contents: JSON.stringify(json, null, 2) });
           onClose();
         })
-        .catch(() => toast.error("Failed to fetch JSON!"))
+        .catch(() => toast.error("无法从该网址获取 JSON。"))
         .finally(() => toast.dismiss("toastFetch"));
     } else if (file) {
       const lastIndex = file.name.lastIndexOf(".");
@@ -48,7 +48,7 @@ export const ImportModal = ({ opened, onClose }: ModalProps) => {
 
   return (
     <Modal
-      title="Import File"
+      title="导入文件"
       opened={opened}
       onClose={() => {
         setFile(null);
@@ -62,22 +62,22 @@ export const ImportModal = ({ opened, onClose }: ModalProps) => {
           value={url}
           onChange={e => setURL(e.target.value)}
           type="url"
-          placeholder="URL of JSON to fetch"
+          placeholder="输入 JSON 文件的网址"
           data-autofocus
         />
         <Paper radius="md" style={{ cursor: "pointer" }}>
           <Dropzone
             onDrop={files => setFile(files[0])}
-            onReject={files => toast.error(`Unable to load file ${files[0].file.name}`)}
+            onReject={files => toast.error(`无法加载文件：${files[0].file.name}`)}
             maxFiles={1}
             p="md"
             accept={["application/json", "application/x-yaml", "text/csv", "application/xml"]}
           >
             <Stack justify="center" align="center" gap="sm" mih={220}>
               <AiOutlineUpload size={48} />
-              <Text fw="bold">Drop here or click to upload files</Text>
+              <Text fw="bold">将文件拖到此处，或点击选择文件</Text>
               <Text c="dimmed" fz="sm">
-                {file?.name ?? "None"}
+                {file?.name ?? "尚未选择文件"}
               </Text>
             </Stack>
           </Dropzone>
@@ -85,7 +85,7 @@ export const ImportModal = ({ opened, onClose }: ModalProps) => {
       </Stack>
       <Group justify="right">
         <Button onClick={handleImportFile} disabled={!(file || url)}>
-          Import
+          导入
         </Button>
       </Group>
     </Modal>

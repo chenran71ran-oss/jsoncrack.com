@@ -89,11 +89,10 @@ export const Section2 = () => {
             order={2}
             c="gray.9"
           >
-            Don&apos;t waste time with JSON formatters
+            格式化 JSON，实时查看结构
           </Title>
           <Text my="md" c="gray.7" fz={16} maw={510}>
-            Format JSON and transform into a readable graph in seconds. JSON Crack is an open-source
-            online tool that helps you visualize and understand data.
+            粘贴 JSON 后，编辑器自动整理缩进，在一旁同步绘制关系图。
           </Text>
           <List
             fz={{
@@ -106,10 +105,10 @@ export const Section2 = () => {
             icon={<LuBadgeCheck size="20" />}
           >
             <SimpleGrid w="fit-content" cols={2}>
-              <List.Item>VS Code Extension</List.Item>
-              <List.Item>Open-source</List.Item>
-              <List.Item>JSON Validator/Formatter</List.Item>
-              <List.Item>Export Image</List.Item>
+              <List.Item>VS Code 扩展</List.Item>
+              <List.Item>开源免费</List.Item>
+              <List.Item>格式化与校验</List.Item>
+              <List.Item>导出图片</List.Item>
             </SimpleGrid>
           </List>
           <Button
@@ -121,11 +120,11 @@ export const Section2 = () => {
             w="fit-content"
             mt="sm"
           >
-            Open JSON Editor
+            打开 JSON 编辑器
           </Button>
         </Stack>
         <StyledDottedContainer>
-          <Image className="jc" src="/assets/diagram.svg" alt="diagram" loading="lazy" />
+          <Image className="jc" src="/assets/diagram.svg" alt="关系图" loading="lazy" />
           <JsonInput
             w={273}
             rows={12}

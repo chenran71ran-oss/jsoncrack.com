@@ -77,11 +77,10 @@ export const Section3 = () => {
             order={2}
             c="gray.9"
           >
-            Visualize and convert to multiple formats
+            在多种数据格式之间转换
           </Title>
           <Text my="md" c="gray.7" fz={16} maw={510}>
-            JSON Crack supports formats like CSV, YAML, and XML, making it easier to visualize your
-            data, no matter the type.
+            JSON、CSV、YAML 和 XML 都能生成关系图。选择目标格式即可转换数据。
           </Text>
           <List
             fz={{
@@ -94,10 +93,10 @@ export const Section3 = () => {
             icon={<LuBadgeCheck size="20" />}
           >
             <SimpleGrid w="fit-content" cols={2}>
-              <List.Item>JSON to CSV</List.Item>
-              <List.Item>YAML to JSON</List.Item>
-              <List.Item>XML to JSON</List.Item>
-              <List.Item>and more...</List.Item>
+              <List.Item>JSON 转 CSV</List.Item>
+              <List.Item>YAML 转 JSON</List.Item>
+              <List.Item>XML 转 JSON</List.Item>
+              <List.Item>更多格式…</List.Item>
             </SimpleGrid>
           </List>
           <Button
@@ -109,7 +108,7 @@ export const Section3 = () => {
             w="fit-content"
             mt="sm"
           >
-            Open Editor
+            打开编辑器
           </Button>
         </Stack>
       </Flex>

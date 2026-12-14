@@ -59,6 +59,9 @@ const theme = createTheme({
     lg: "12px",
   },
   components: {
+    Modal: {
+      defaultProps: { closeButtonProps: { "aria-label": "关闭" } },
+    },
     Button: {
       defaultProps: {
         fw: 500,

@@ -125,10 +125,10 @@ const EditorPage = () => {
       <Head>
         {generateNextSeo({
           ...SEO,
-          title: "Editor | JSON Crack",
+          title: "编辑器 | JSON Crack",
           description:
-            "JSON Crack Editor is a tool for visualizing into graphs, analyzing, editing, formatting, querying, transforming and validating JSON, CSV, YAML, XML, and more.",
-          canonical: "https://jsoncrack.com/editor",
+            "在浏览器里编辑、格式化和校验 JSON、CSV、YAML 与 XML，实时查看交互式关系图和树形结构。",
+          canonical: "https://json.chenran71ran.cc/editor",
         })}
       </Head>
       <ThemeProvider theme={darkmodeEnabled ? darkTheme : lightTheme}>
@@ -156,11 +156,11 @@ const EditorPage = () => {
                 </Allotment.Pane>
               </StyledEditor>
               {fullscreen && (
-                <Tooltip label="Open editor" position="right" withArrow openDelay={750}>
+                <Tooltip label="打开编辑器" position="right" withArrow openDelay={750}>
                   <StyledOpenEditorButton
                     $dark={darkmodeEnabled}
                     onClick={openEditor}
-                    aria-label="open editor"
+                    aria-label="打开编辑器"
                     type="button"
                   >
                     <LuChevronsRight size={16} />

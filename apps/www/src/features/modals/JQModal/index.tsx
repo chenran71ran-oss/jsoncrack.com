@@ -9,11 +9,10 @@ export const JQModal = ({ opened, onClose }: ModalProps) => {
   const [query, setQuery] = React.useState("");
 
   return (
-    <Modal title="JSON Query" size="lg" opened={opened} onClose={onClose} centered>
+    <Modal title="JSON 查询 (jq)" size="lg" opened={opened} onClose={onClose} centered>
       <Stack>
         <Text fz="sm">
-          jq is a lightweight and flexible command-line JSON processor. JSON Crack uses simplified
-          version of jq, not all features are supported.
+          使用 jq 筛选或转换 JSON。此编辑器支持部分 jq 功能，运行后会用结果替换当前内容。
           <br />
           <Anchor
             fz="sm"
@@ -21,17 +20,17 @@ export const JQModal = ({ opened, onClose }: ModalProps) => {
             href="https://jqlang.github.io/jq/manual/"
             rel="noopener noreferrer"
           >
-            Read documentation. <VscLinkExternal />
+            查看文档 <VscLinkExternal />
           </Anchor>
         </Text>
         <TextInput
           leftSection="jq"
-          placeholder="Enter jq query"
+          placeholder="输入 jq 查询表达式"
           value={query}
           onChange={e => setQuery(e.currentTarget.value)}
         />
         <Group justify="right">
-          <Button onClick={() => updateJson(query, onClose)}>Display on Graph</Button>
+          <Button onClick={() => updateJson(query, onClose)}>在图中显示</Button>
         </Group>
       </Stack>
     </Modal>

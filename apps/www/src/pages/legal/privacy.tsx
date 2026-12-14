@@ -14,7 +14,7 @@ const Privacy = () => {
           ...SEO,
           title: "Privacy Policy - JSON Crack",
           description: "JSON Crack Privacy Policy",
-          canonical: "https://jsoncrack.com/legal/privacy",
+          canonical: "https://json.chenran71ran.cc/legal/privacy",
         })}
       </Head>
       <Container my={50} size="md" pb="lg">

@@ -1,7 +1,7 @@
 {
   "name": "JSON Crack",
   "short_name": "JSON Crack",
-  "description": "JSON Crack Editor is a tool for visualizing into graphs, analyzing, editing, formatting, querying, transforming and validating JSON, CSV, YAML, XML, and more.",
+  "description": "在浏览器里编辑、格式化和校验 JSON、CSV、YAML 与 XML，实时查看交互式关系图和树形结构。",
   "theme_color": "#36393e",
   "background_color": "#36393e",
   "display": "standalone",

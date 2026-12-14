@@ -13,7 +13,7 @@ export const FullscreenDropzone = () => {
     <Dropzone.FullScreen
       maxFiles={1}
       accept={["application/json", "application/x-yaml", "text/csv", "application/xml"]}
-      onReject={files => toast.error(`Unable to load file ${files[0].file.name}`)}
+      onReject={files => toast.error(`无法加载文件：${files[0].file.name}`)}
       onDrop={async e => {
         try {
           const fileContent = await e[0].text();
@@ -21,7 +21,7 @@ export const FullscreenDropzone = () => {
           if (!fileExtension) fileExtension = FileFormat.JSON;
           setContents({ contents: fileContent, format: fileExtension, hasChanges: false });
         } catch (err) {
-          toast.error("An error occurred while reading the file.");
+          toast.error("读取文件时出错。");
           console.error(err);
         }
       }}
@@ -37,19 +37,19 @@ export const FullscreenDropzone = () => {
         <Dropzone.Accept>
           <VscFiles size={100} />
           <Text fz="h1" fw={500} mt="lg">
-            Upload to JSON Crack
+            松开以导入文件
           </Text>
           <Text fz="lg" c="dimmed" mt="sm">
-            (Max file size: 300 KB)
+            （文件大小上限：300 KB）
           </Text>
         </Dropzone.Accept>
         <Dropzone.Reject>
           <VscCircleSlash size={100} />
           <Text fz="h1" fw={500} mt="lg">
-            Invalid file
+            文件格式不支持
           </Text>
           <Text fz="lg" c="dimmed" mt="sm">
-            Allowed formats are JSON, YAML, CSV, XML
+            支持 JSON、YAML、CSV 和 XML
           </Text>
         </Dropzone.Reject>
       </Group>

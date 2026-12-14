@@ -25,16 +25,16 @@ export const FileMenu = () => {
   return (
     <Menu shadow="md" withArrow>
       <Menu.Target>
-        <StyledToolElement title="File">
+        <StyledToolElement title="文件">
           <Flex align="center" gap={3}>
-            File
+            文件
             <CgChevronDown />
           </Flex>
         </StyledToolElement>
       </Menu.Target>
       <Menu.Dropdown>
-        <Menu.Item onClick={() => setVisible("ImportModal", true)}>Import</Menu.Item>
-        <Menu.Item onClick={handleSave}>Export</Menu.Item>
+        <Menu.Item onClick={() => setVisible("ImportModal", true)}>导入</Menu.Item>
+        <Menu.Item onClick={handleSave}>导出文件</Menu.Item>
       </Menu.Dropdown>
     </Menu>
   );

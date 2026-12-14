@@ -149,9 +149,9 @@ export const Toolbar = () => {
       )}
       <StyledToolbar>
         <Flex gap={4} align="center">
-          <Tooltip label="Center first item (⇧1)" position="top" withArrow openDelay={750}>
+          <Tooltip label="定位首个节点 (⇧1)" position="top" withArrow openDelay={750}>
             <ActionIcon
-              aria-label="center first item"
+              aria-label="定位首个节点"
               size="lg"
               radius="md"
               variant="subtle"
@@ -165,9 +165,9 @@ export const Toolbar = () => {
             </ActionIcon>
           </Tooltip>
 
-          <Tooltip label="Fit to center (⇧2)" position="top" withArrow openDelay={750}>
+          <Tooltip label="居中显示全图 (⇧2)" position="top" withArrow openDelay={750}>
             <ActionIcon
-              aria-label="fit to center"
+              aria-label="居中显示全图"
               size="lg"
               radius="md"
               variant="subtle"
@@ -182,7 +182,7 @@ export const Toolbar = () => {
           </Tooltip>
 
           <ActionIcon
-            aria-label="zoom out"
+            aria-label="缩小"
             size="lg"
             radius="md"
             variant="subtle"
@@ -196,7 +196,7 @@ export const Toolbar = () => {
           </ActionIcon>
 
           <ActionIcon
-            aria-label="zoom in"
+            aria-label="放大"
             size="lg"
             radius="md"
             variant="subtle"
@@ -211,9 +211,9 @@ export const Toolbar = () => {
 
           <Divider orientation="vertical" mx={2} />
 
-          <Tooltip label={`Export (${coreKey}+S)`} position="top" withArrow openDelay={750}>
+          <Tooltip label={`导出图片 (${coreKey}+S)`} position="top" withArrow openDelay={750}>
             <ActionIcon
-              aria-label="export"
+              aria-label="导出图片"
               size="lg"
               radius="md"
               variant="subtle"
@@ -224,9 +224,9 @@ export const Toolbar = () => {
             </ActionIcon>
           </Tooltip>
 
-          <Tooltip label={`Search (${coreKey}+F)`} position="top" withArrow openDelay={750}>
+          <Tooltip label={`搜索节点 (${coreKey}+F)`} position="top" withArrow openDelay={750}>
             <ActionIcon
-              aria-label="search"
+              aria-label="搜索节点"
               size="lg"
               radius="md"
               variant={searchOpen ? "light" : "subtle"}
@@ -237,9 +237,9 @@ export const Toolbar = () => {
             </ActionIcon>
           </Tooltip>
 
-          <Tooltip label="Rotate layout" position="top" withArrow openDelay={750}>
+          <Tooltip label="旋转布局" position="top" withArrow openDelay={750}>
             <ActionIcon
-              aria-label="rotate layout"
+              aria-label="旋转布局"
               size="lg"
               radius="md"
               variant="subtle"
@@ -251,13 +251,13 @@ export const Toolbar = () => {
           </Tooltip>
 
           <Tooltip
-            label={collapsedCount > 0 ? `Expand all (${collapsedCount} collapsed)` : "Collapse all"}
+            label={collapsedCount > 0 ? `全部展开（已折叠 ${collapsedCount} 项）` : "全部折叠"}
             position="top"
             withArrow
             openDelay={750}
           >
             <ActionIcon
-              aria-label={collapsedCount > 0 ? "expand all" : "collapse all"}
+              aria-label={collapsedCount > 0 ? "全部展开" : "全部折叠"}
               size="lg"
               radius="md"
               variant="subtle"
@@ -280,9 +280,9 @@ export const Toolbar = () => {
 
           <Menu trigger="click" position="top-end">
             <Menu.Target>
-              <Tooltip label="Preferences" position="top" withArrow openDelay={750}>
+              <Tooltip label="偏好设置" position="top" withArrow openDelay={750}>
                 <ActionIcon
-                  aria-label="preferences"
+                  aria-label="偏好设置"
                   size="lg"
                   radius="md"
                   variant="subtle"
@@ -299,7 +299,7 @@ export const Toolbar = () => {
                 onClick={() => toggleDarkMode(!darkmodeEnabled)}
                 closeMenuOnClick={false}
               >
-                {darkmodeEnabled ? "Light Mode" : "Dark Mode"}
+                {darkmodeEnabled ? "浅色模式" : "深色模式"}
               </Menu.Item>
               <Menu.Item
                 fz="sm"
@@ -310,7 +310,7 @@ export const Toolbar = () => {
                 }}
                 closeMenuOnClick={false}
               >
-                Zoom on Scroll
+                滚轮缩放
               </Menu.Item>
               <Menu.Item
                 fz="sm"
@@ -321,7 +321,7 @@ export const Toolbar = () => {
                 }}
                 closeMenuOnClick={false}
               >
-                Rulers
+                显示网格
               </Menu.Item>
             </Menu.Dropdown>
           </Menu>

@@ -27,12 +27,10 @@ export const JPathModal = ({ opened, onClose }: ModalProps) => {
   };
 
   return (
-    <Modal title="JSON Path" size="lg" opened={opened} onClose={onClose} centered>
+    <Modal title="路径查询 (JSONPath)" size="lg" opened={opened} onClose={onClose} centered>
       <Stack>
         <Text fz="sm">
-          JsonPath expressions always refer to a JSON structure in the same way as XPath expression
-          are used in combination with an XML document. The &quot;root member object&quot; in
-          JsonPath is always referred to as $ regardless if it is an object or array.
+          用 JSONPath 提取指定路径的数据。根节点用 $ 表示，例如 $.items[0] 选取 items 数组的第一项。运行后，查询结果会替换编辑器中的内容。
           <br />
           <Anchor
             fz="sm"
@@ -40,18 +38,18 @@ export const JPathModal = ({ opened, onClose }: ModalProps) => {
             href="https://docs.oracle.com/cd/E60058_01/PDF/8.0.8.x/8.0.8.0.0/PMF_HTML/JsonPath_Expressions.htm"
             rel="noopener noreferrer"
           >
-            Read documentation. <VscLinkExternal />
+            查看文档 <VscLinkExternal />
           </Anchor>
         </Text>
         <TextInput
           value={query}
           onChange={e => setQuery(e.currentTarget.value)}
-          placeholder="Enter JSON Path..."
+          placeholder="输入 JSONPath 表达式"
           data-autofocus
         />
         <Group justify="right">
           <Button onClick={evaluteJsonPath} disabled={!query.length}>
-            Run
+            运行
           </Button>
         </Group>
       </Stack>

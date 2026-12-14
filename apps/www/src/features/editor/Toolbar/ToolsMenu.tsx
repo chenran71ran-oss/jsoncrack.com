@@ -15,7 +15,7 @@ export const ToolsMenu = () => {
       <Menu.Target>
         <StyledToolElement onClick={() => gaEvent("show_tools_menu")}>
           <Flex align="center" gap={3}>
-            Tools <CgChevronDown />
+            工具 <CgChevronDown />
           </Flex>
         </StyledToolElement>
       </Menu.Target>
@@ -27,7 +27,7 @@ export const ToolsMenu = () => {
             gaEvent("open_jq_modal");
           }}
         >
-          JSON Query (jq)
+          JSON 查询 (jq)
         </Menu.Item>
         <Menu.Item
           leftSection={<MdFilterListAlt />}
@@ -36,7 +36,7 @@ export const ToolsMenu = () => {
             gaEvent("open_json_path_modal");
           }}
         >
-          JSON Path
+          路径查询 (JSONPath)
         </Menu.Item>
         <Menu.Item
           leftSection={<VscJson />}
@@ -45,7 +45,7 @@ export const ToolsMenu = () => {
             gaEvent("open_schema_modal");
           }}
         >
-          JSON Schema
+          结构校验 (JSON Schema)
         </Menu.Item>
         <Menu.Divider />
         <Menu.Item
@@ -55,7 +55,7 @@ export const ToolsMenu = () => {
             gaEvent("open_type_modal");
           }}
         >
-          Generate Type
+          生成类型
         </Menu.Item>
       </Menu.Dropdown>
     </Menu>

@@ -136,7 +136,7 @@ const useFile = create<FileStates & JsonActions>()((set, get) => ({
       return useJson.setState({ json: jsonStr, loading: false });
     } catch {
       get().clear();
-      toast.error("Failed to fetch document from URL!");
+      toast.error("无法从该网址读取文档。");
     }
   },
   checkEditorSession: (url, widget) => {

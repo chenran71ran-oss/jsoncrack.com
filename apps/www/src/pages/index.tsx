@@ -15,7 +15,7 @@ import Layout from "../layout/PageLayout";
 export const HomePage = (props: InferGetStaticPropsType<typeof getStaticProps>) => {
   return (
     <Layout>
-      <Head>{generateNextSeo({ ...SEO, canonical: "https://jsoncrack.com" })}</Head>
+      <Head>{generateNextSeo({ ...SEO, canonical: "https://json.chenran71ran.cc" })}</Head>
       <HeroSection stars={props.stars} />
       <HeroPreview />
       <Section1 />

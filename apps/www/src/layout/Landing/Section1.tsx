@@ -57,7 +57,7 @@ export const Section1 = () => {
         mx="auto"
         mb="15"
       >
-        Make working with JSON easy
+        三步读懂 JSON
       </Title>
       <Title
         order={3}
@@ -70,8 +70,7 @@ export const Section1 = () => {
         fz={{ base: 16, sm: 18 }}
         w={{ base: "100%", md: "600" }}
       >
-        JSON Crack eliminates the chaos of raw, messy data, making the complex appear simple and
-        easy to understand.
+        用节点和连线展示嵌套关系，快速看清数据的层次。
       </Title>
       <SimpleGrid
         cols={{
@@ -90,13 +89,13 @@ export const Section1 = () => {
           }}
         >
           <StyledImageWrapper>
-            <Image src="/assets/step1-visual.png" pos="relative" w="100%" alt="upload" />
+            <Image src="/assets/step1-visual.png" pos="relative" w="100%" alt="导入文件" />
           </StyledImageWrapper>
           <Title ta="center" c="black" order={3}>
-            Upload your data
+            导入数据
           </Title>
           <Text ta="center" c="gray.7">
-            Upload your JSON file, URL, or type your data directly into our easy-to-use text editor.
+            选择本地文件、输入 JSON 网址，或直接在编辑器中粘贴数据。
           </Text>
         </Stack>
         <Stack
@@ -110,14 +109,13 @@ export const Section1 = () => {
           }}
         >
           <StyledImageWrapper>
-            <Image src="/assets/step2-visual.png" pos="relative" w="100%" alt="visualize" />
+            <Image src="/assets/step2-visual.png" pos="relative" w="100%" alt="数据可视化" />
           </StyledImageWrapper>
           <Title ta="center" c="black" order={3}>
-            Visualize your JSON
+            查看结构
           </Title>
           <Text ta="center" c="gray.7">
-            Your data will automatically be turned into a visual tree graph so you can quickly
-            understand your data at a glance.
+            数据自动生成关系图。展开或折叠分支，查看每一层的内容。
           </Text>
         </Stack>
         <Stack
@@ -131,14 +129,13 @@ export const Section1 = () => {
           }}
         >
           <StyledImageWrapper>
-            <Image src="/assets/step3-visual.png" pos="relative" w="100%" alt="export image" />
+            <Image src="/assets/step3-visual.png" pos="relative" w="100%" alt="导出图片" />
           </StyledImageWrapper>
           <Title ta="center" c="black" order={3}>
-            Export to image
+            导出图片
           </Title>
           <Text ta="center" c="gray.7">
-            Once you&apos;re satisfied, you can export an image of your graph as PNG, JPEG, or SVG
-            and share with others.
+            将图表导出为 PNG、JPEG 或 SVG，与他人分享。
           </Text>
         </Stack>
       </SimpleGrid>

@@ -15,12 +15,12 @@ export const SchemaModal = ({ opened, onClose }: ModalProps) => {
     JSON.stringify(
       {
         $schema: "http://json-schema.org/draft-04/schema#",
-        title: "Product",
-        description: "A product from catalog",
+        title: "商品",
+        description: "目录中的商品",
         type: "object",
         properties: {
           id: {
-            description: "The unique identifier for a product",
+            description: "商品的唯一标识符",
             type: "integer",
           },
         },
@@ -37,31 +37,31 @@ export const SchemaModal = ({ opened, onClose }: ModalProps) => {
       setJsonSchema(parsedSchema);
 
       gaEvent("apply_json_schema");
-      toast.success("Applied schema!");
+      toast.success("已应用校验规则。");
       onClose();
     } catch {
-      toast.error("Invalid Schema");
+      toast.error("校验规则无效。");
     }
   };
 
   const onClear = () => {
     setJsonSchema(null);
     setSchema("");
-    toast("Disabled JSON Schema");
+    toast("已停用 JSON Schema 校验。");
     onClose();
   };
 
   return (
-    <Modal title="JSON Schema" size="lg" opened={opened} onClose={onClose} centered>
+    <Modal title="结构校验 (JSON Schema)" size="lg" opened={opened} onClose={onClose} centered>
       <Stack>
-        <Text fz="sm">Any validation failures are shown at the bottom toolbar of pane.</Text>
+        <Text fz="sm">校验未通过时，点击编辑器上方的“无效”可查看原因。</Text>
         <Anchor
           fz="sm"
           target="_blank"
           href="https://niem.github.io/json/sample-schema/"
           rel="noopener noreferrer"
         >
-          View Examples <VscLinkExternal />
+          查看示例 <VscLinkExternal />
         </Anchor>
         <Paper withBorder radius="sm" style={{ overflow: "hidden" }}>
           <Editor
@@ -82,10 +82,10 @@ export const SchemaModal = ({ opened, onClose }: ModalProps) => {
         </Paper>
         <Group p="0" justify="right">
           <Button variant="subtle" color="gray" onClick={onClear} disabled={!schema}>
-            Clear
+            清空
           </Button>
           <Button variant="default" onClick={onApply} disabled={!schema}>
-            Apply
+            应用
           </Button>
         </Group>
       </Stack>

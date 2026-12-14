@@ -27,7 +27,7 @@ const StyledFrame = styled.iframe`
 
 const iframeExample = `<iframe
   id="json-crack-embed"
-  src="https://jsoncrack.com/widget"
+  src="https://json.chenran71ran.cc/widget"
   width="100%"
   height="600"
   style="border: none;"
@@ -35,7 +35,7 @@ const iframeExample = `<iframe
 
 const fetchExample = `<iframe
   id="json-crack-embed"
-  src="https://jsoncrack.com/widget?json=https://catfact.ninja/fact"
+  src="https://json.chenran71ran.cc/widget?json=https://catfact.ninja/fact"
   width="100%"
   height="600"
   style="border: none;"
@@ -65,20 +65,19 @@ const Docs = () => {
       <Head>
         {generateNextSeo({
           ...SEO,
-          title: "Documentation - JSON Crack",
+          title: "嵌入文档 | JSON Crack",
           description:
-            "Integrate JSON Crack into your website with iframes, postMessage API, or the React component.",
-          canonical: "https://jsoncrack.com/docs",
+            "用 iframe、postMessage API 或 React 组件把 JSON Crack 嵌入网站。",
+          canonical: "https://json.chenran71ran.cc/docs",
         })}
       </Head>
       <Container size="md" py={60}>
         <Stack gap={12} mb={48}>
           <Title order={1} c="gray.9" fz={{ base: 28, sm: 36 }}>
-            Embed Documentation
+            嵌入文档
           </Title>
           <Text c="gray.6" fz={18} maw={600}>
-            Three ways to integrate JSON Crack into your app: iframe widget, postMessage API, or the
-            React component.
+            可通过 iframe、postMessage API 或 React 组件在应用中使用 JSON Crack。
           </Text>
         </Stack>
 
@@ -87,10 +86,10 @@ const Docs = () => {
           <Paper bg="white" p={{ base: "md", sm: "xl" }} radius="lg" withBorder>
             <Stack gap="md">
               <Badge variant="light" color="violet" size="lg" radius="sm" w="fit-content">
-                React Component
+                React 组件
               </Badge>
               <Text c="gray.7" fz={15} lh={1.7}>
-                For React applications, use the{" "}
+                在 React 项目中安装{" "}
                 <Anchor
                   href="https://www.npmjs.com/package/jsoncrack-react"
                   target="_blank"
@@ -98,12 +97,13 @@ const Docs = () => {
                 >
                   jsoncrack-react
                 </Anchor>{" "}
-                package for a native integration with full control over props and callbacks. See the
-                npm page for the full API reference and latest documentation.
+                即可直接配置组件属性和回调。完整 API 和最新文档见 npm 页面。
               </Text>
               <CodeHighlight
                 language="bash"
                 code={reactInstall}
+                copyLabel="复制到剪贴板"
+                copiedLabel="已复制到剪贴板"
                 withCopyButton
                 styles={{ codeHighlight: { borderRadius: 8 } }}
               />
@@ -114,15 +114,16 @@ const Docs = () => {
           <Paper bg="white" p={{ base: "md", sm: "xl" }} radius="lg" withBorder>
             <Stack gap="md">
               <Badge variant="light" color="blue" size="lg" radius="sm" w="fit-content">
-                1. Iframe Widget
+                1. 嵌入 iframe
               </Badge>
               <Text c="gray.7" fz={15} lh={1.7}>
-                The simplest way to embed JSON Crack. Add an iframe pointing to <Code>/widget</Code>{" "}
-                and it will render an interactive graph viewer.
+                在页面中添加指向 <Code>/widget</Code> 的 iframe，即可显示交互式关系图。
               </Text>
               <CodeHighlight
                 language="html"
                 code={iframeExample}
+                copyLabel="复制到剪贴板"
+                copiedLabel="已复制到剪贴板"
                 withCopyButton
                 styles={{ codeHighlight: { borderRadius: 8 } }}
               />
@@ -133,24 +134,24 @@ const Docs = () => {
           <Paper bg="white" p={{ base: "md", sm: "xl" }} radius="lg" withBorder>
             <Stack gap="md">
               <Badge variant="light" color="blue" size="lg" radius="sm" w="fit-content">
-                2. Load Data from URL
+                2. 从网址加载数据
               </Badge>
               <Text c="gray.7" fz={15} lh={1.7}>
-                Pass a <Code>json</Code> query parameter with a URL to automatically fetch and
-                display remote data. This works on both the widget and the{" "}
+                将数据网址作为 <Code>json</Code> 参数传入即可自动加载并显示数据。此方法适用于嵌入组件和
                 <Anchor href="/editor?json=https://catfact.ninja/fact" fz={15}>
-                  editor
-                </Anchor>{" "}
-                page.
+                  编辑器
+                </Anchor>。
               </Text>
               <CodeHighlight
                 language="html"
                 code={fetchExample}
+                copyLabel="复制到剪贴板"
+                copiedLabel="已复制到剪贴板"
                 withCopyButton
                 styles={{ codeHighlight: { borderRadius: 8 } }}
               />
               <StyledFrame
-                title="Fetch from URL example"
+                title="从网址加载数据示例"
                 src="https://codepen.io/AykutSarac/embed/KKBpWVR?default-tab=html%2Cresult"
                 loading="eager"
               />
@@ -164,7 +165,7 @@ const Docs = () => {
                 3. postMessage API
               </Badge>
               <Text c="gray.7" fz={15} lh={1.7}>
-                For dynamic updates, use the{" "}
+                使用{" "}
                 <Anchor
                   href="https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage"
                   target="_blank"
@@ -172,7 +173,7 @@ const Docs = () => {
                 >
                   postMessage API
                 </Anchor>{" "}
-                to send JSON data and display options to the widget at any time.
+                可随时更新组件中的 JSON 数据和显示选项。
               </Text>
 
               <Paper
@@ -184,23 +185,23 @@ const Docs = () => {
               >
                 <Text c="gray.8" fz={14} lh={1.7}>
                   <Text span fw={600}>
-                    Important:
+                    注意：
                   </Text>{" "}
-                  The iframe must be defined <b>before</b> the script tag. The widget posts its{" "}
-                  <Code>id</Code> attribute back to the parent when ready — listen for this message
-                  before sending data.
+                  iframe 必须在脚本标签<b>之前</b>定义。组件就绪后会将 <Code>id</Code> 发给父页面。请在收到这条消息后再发送数据。
                 </Text>
               </Paper>
 
               <CodeHighlight
                 language="javascript"
                 code={postMessageExample}
+                copyLabel="复制到剪贴板"
+                copiedLabel="已复制到剪贴板"
                 withCopyButton
                 styles={{ codeHighlight: { borderRadius: 8 } }}
               />
 
               <Title order={4} c="gray.8" mt="xs">
-                Message Options
+                消息参数
               </Title>
               <Table
                 withTableBorder
@@ -211,9 +212,9 @@ const Docs = () => {
               >
                 <Table.Thead bg="gray.0">
                   <Table.Tr>
-                    <Table.Th c="gray.7">Property</Table.Th>
-                    <Table.Th c="gray.7">Type</Table.Th>
-                    <Table.Th c="gray.7">Description</Table.Th>
+                    <Table.Th c="gray.7">属性</Table.Th>
+                    <Table.Th c="gray.7">类型</Table.Th>
+                    <Table.Th c="gray.7">说明</Table.Th>
                   </Table.Tr>
                 </Table.Thead>
                 <Table.Tbody>
@@ -224,7 +225,7 @@ const Docs = () => {
                     <Table.Td>
                       <Code>string</Code>
                     </Table.Td>
-                    <Table.Td>Stringified JSON data to visualize</Table.Td>
+                    <Table.Td>要绘制的 JSON 字符串</Table.Td>
                   </Table.Tr>
                   <Table.Tr>
                     <Table.Td>
@@ -233,7 +234,7 @@ const Docs = () => {
                     <Table.Td>
                       <Code>&quot;light&quot; | &quot;dark&quot;</Code>
                     </Table.Td>
-                    <Table.Td>Color theme for the graph</Table.Td>
+                    <Table.Td>图表配色</Table.Td>
                   </Table.Tr>
                   <Table.Tr>
                     <Table.Td>
@@ -245,14 +246,14 @@ const Docs = () => {
                       </Code>
                     </Table.Td>
                     <Table.Td>
-                      Layout direction of the graph (default: <Code>RIGHT</Code>)
+                      布局方向（默认值：<Code>RIGHT</Code>）
                     </Table.Td>
                   </Table.Tr>
                 </Table.Tbody>
               </Table>
 
               <StyledFrame
-                title="Post message example"
+                title="发送消息示例"
                 src="https://codepen.io/AykutSarac/embed/rNrVyWP?default-tab=html%2Cresult"
                 loading="lazy"
               />
@@ -260,10 +261,10 @@ const Docs = () => {
               <Divider my="xs" />
 
               <Title order={4} c="gray.8">
-                Sending Data on Page Load
+                在页面加载时发送数据
               </Title>
               <StyledFrame
-                title="On page load example"
+                title="页面加载示例"
                 src="https://codepen.io/AykutSarac/embed/QWBbpqx?default-tab=html%2Cresult"
                 loading="lazy"
               />

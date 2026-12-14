@@ -103,8 +103,8 @@ export const BottomBar = () => {
   return (
     <StyledBottomBar>
       <StyledLeft>
-        <Tooltip label="Close editor" position="bottom" withArrow openDelay={750}>
-          <StyledBottomBarItem onClick={toggleEditor} aria-label="close editor">
+        <Tooltip label="收起编辑器" position="bottom" withArrow openDelay={750}>
+          <StyledBottomBarItem onClick={toggleEditor} aria-label="收起编辑器">
             <LuPanelLeftClose size={14} />
           </StyledBottomBarItem>
         </Tooltip>
@@ -115,7 +115,7 @@ export const BottomBar = () => {
                 <Flex align="center" gap={2}>
                   <VscError color="red" />
                   <Text c="red" fw={500} fz="xs">
-                    Invalid
+                    无效
                   </Text>
                 </Flex>
               </Popover.Target>
@@ -126,7 +126,7 @@ export const BottomBar = () => {
           ) : (
             <Flex align="center" gap={2}>
               <VscCheck />
-              <Text size="xs">Valid</Text>
+              <Text size="xs">有效</Text>
             </Flex>
           )}
         </StyledBottomBarItem>
@@ -137,12 +137,12 @@ export const BottomBar = () => {
           }}
         >
           {liveTransformEnabled ? <VscSync /> : <VscSyncIgnored />}
-          <Text fz="xs">Live Transform</Text>
+          <Text fz="xs">实时转换</Text>
         </StyledBottomBarItem>
         {!liveTransformEnabled && (
           <StyledBottomBarItem onClick={() => setContents({})} disabled={!!error}>
             <VscRunAll />
-            Click to Transform
+            立即转换
           </StyledBottomBarItem>
         )}
       </StyledLeft>

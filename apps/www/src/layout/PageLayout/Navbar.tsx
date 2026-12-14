@@ -71,7 +71,7 @@ export const Navbar = () => {
             rel="noopener"
             leftSection={<VscVscode size={16} />}
           >
-            VS Code
+            VS Code 扩展
           </Button>
           <Button
             component="a"
@@ -84,7 +84,7 @@ export const Navbar = () => {
             rel="noopener"
             leftSection={<FaChrome size={16} />}
           >
-            Chrome
+            Chrome 扩展
           </Button>
           <Button
             component={Link}
@@ -95,7 +95,7 @@ export const Navbar = () => {
             size="md"
             radius="md"
           >
-            Embed
+            嵌入文档
           </Button>
           <Button
             component="a"
@@ -107,7 +107,7 @@ export const Navbar = () => {
             radius="md"
             rel="noopener"
           >
-            Open Source
+            开源项目
           </Button>
         </Center>
         <Right>
@@ -120,7 +120,7 @@ export const Navbar = () => {
             radius="md"
             rel="noopener"
           >
-            Upgrade
+            升级
           </Button>
           <Button
             radius="md"
@@ -130,7 +130,7 @@ export const Navbar = () => {
             visibleFrom="sm"
             size="md"
           >
-            Editor
+            编辑器
           </Button>
         </Right>
       </StyledNavbar>

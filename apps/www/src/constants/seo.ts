@@ -1,15 +1,15 @@
 import type { DefaultSeoProps } from "next-seo/pages";
 
 export const SEO: DefaultSeoProps = {
-  title: "JSON Crack | Online JSON Viewer - Transform your data into interactive graphs",
+  title: "JSON Crack | 在线 JSON 可视化工具",
   description:
-    "JSON Crack Editor is a tool for visualizing into graphs, analyzing, editing, formatting, querying, transforming and validating JSON, CSV, YAML, XML, and more.",
+    "在浏览器里编辑、格式化和校验 JSON、CSV、YAML 与 XML，实时查看交互式关系图和树形结构。",
   themeColor: "#36393E",
   openGraph: {
     type: "website",
     images: [
       {
-        url: "https://jsoncrack.com/assets/jsoncrack.png",
+        url: "https://json.chenran71ran.cc/assets/jsoncrack.png",
         width: 1200,
         height: 627,
       },

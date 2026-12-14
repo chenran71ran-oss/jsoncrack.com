@@ -51,9 +51,9 @@ export const NodeModal = ({ opened, onClose }: ModalProps) => {
         <Stack gap="xs">
           <Flex justify="space-between" align="center">
             <Text fz="xs" fw={500}>
-              Content
+              节点内容
             </Text>
-            <CloseButton onClick={onClose} />
+            <CloseButton aria-label="关闭" onClick={onClose} />
           </Flex>
           <ScrollArea.Autosize mah={250} maw={600}>
             <CodeHighlight
@@ -61,12 +61,14 @@ export const NodeModal = ({ opened, onClose }: ModalProps) => {
               miw={350}
               maw={600}
               language="json"
+              copyLabel="复制到剪贴板"
+              copiedLabel="已复制到剪贴板"
               withCopyButton
             />
           </ScrollArea.Autosize>
         </Stack>
         <Text fz="xs" fw={500}>
-          JSON Path
+          JSON 路径
         </Text>
         <ScrollArea.Autosize maw={600}>
           <CodeHighlight
@@ -74,8 +76,8 @@ export const NodeModal = ({ opened, onClose }: ModalProps) => {
             miw={350}
             mah={250}
             language="json"
-            copyLabel="Copy to clipboard"
-            copiedLabel="Copied to clipboard"
+            copyLabel="复制到剪贴板"
+            copiedLabel="已复制到剪贴板"
             withCopyButton
           />
         </ScrollArea.Autosize>
@@ -89,7 +91,7 @@ export const NodeModal = ({ opened, onClose }: ModalProps) => {
           size="sm"
           leftSection={<LuPencil size={14} />}
         >
-          Edit in ToDiagram
+          在 ToDiagram 中编辑
         </Button>
       </Stack>
     </Modal>

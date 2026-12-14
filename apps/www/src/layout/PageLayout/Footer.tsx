@@ -19,7 +19,7 @@ export const Footer = () => {
         <Flex gap={60} visibleFrom="sm">
           <Stack gap="xs">
             <Text fz="sm" c="white">
-              Product
+              产品
             </Text>
             <Anchor
               fz="sm"
@@ -27,7 +27,7 @@ export const Footer = () => {
               href="https://marketplace.visualstudio.com/items?itemName=AykutSarac.jsoncrack-vscode"
               rel="noopener"
             >
-              VS Code
+              VS Code 扩展
             </Anchor>
             <Anchor
               href="https://github.com/AykutSarac/jsoncrack.com"
@@ -36,7 +36,7 @@ export const Footer = () => {
               target="_blank"
               rel="noopener"
             >
-              Open Source
+              开源项目
             </Anchor>
             <Anchor
               href="https://todiagram.com?utm_source=jsoncrack&utm_medium=footer"
@@ -49,18 +49,18 @@ export const Footer = () => {
           </Stack>
           <Stack gap="xs">
             <Text fz="sm" c="white">
-              Resources
+              资源
             </Text>
             <Anchor component={Link} prefetch={false} fz="sm" c="gray.5" href="/#faq">
-              FAQ
+              常见问题
             </Anchor>
             <Anchor component={Link} prefetch={false} fz="sm" c="gray.5" href="/docs">
-              Docs
+              文档
             </Anchor>
           </Stack>
           <Stack gap="xs">
             <Text fz="sm" c="white">
-              Social
+              社区
             </Text>
             <Flex gap="xs">
               <Anchor
@@ -108,12 +108,12 @@ export const Footer = () => {
         </Text>
         <Anchor component={Link} prefetch={false} fz="sm" c="dimmed" href="/legal/terms">
           <Text fz="sm" c="dimmed">
-            Terms
+            使用条款
           </Text>
         </Anchor>
         <Anchor component={Link} prefetch={false} fz="sm" c="dimmed" href="/legal/privacy">
           <Text fz="sm" c="dimmed">
-            Privacy
+            隐私政策
           </Text>
         </Anchor>
       </Flex>

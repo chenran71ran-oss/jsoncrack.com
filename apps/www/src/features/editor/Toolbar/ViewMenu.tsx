@@ -16,7 +16,7 @@ export const ViewMenu = () => {
       <Menu.Target>
         <StyledToolElement onClick={() => gaEvent("show_view_menu")}>
           <Flex align="center" gap={3}>
-            View <CgChevronDown />
+            视图 <CgChevronDown />
           </Flex>
         </StyledToolElement>
       </Menu.Target>
@@ -30,8 +30,8 @@ export const ViewMenu = () => {
             gaEvent("change_view_mode", { label: e });
           }}
           data={[
-            { value: ViewMode.Graph, label: "Graph" },
-            { value: ViewMode.Tree, label: "Tree" },
+            { value: ViewMode.Graph, label: "关系图" },
+            { value: ViewMode.Tree, label: "树形视图" },
           ]}
           fullWidth
           orientation="vertical"

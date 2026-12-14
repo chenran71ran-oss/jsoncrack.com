@@ -3,15 +3,19 @@ import styled from "styled-components";
 import { getToDiagramEditorUrl, openInToDiagram } from "../../../../lib/utils/todiagramHandoff";
 import useFile from "../../../../store/useFile";
 
-const BUTTON_IMAGE = "/assets/open-in-todiagram.svg";
-
 const StyledLink = styled.a`
   position: absolute;
   bottom: 14px;
   left: 14px;
   z-index: 3;
-  display: block;
-  line-height: 0;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 14px;
+  height: 39px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #17171a;
+  background: linear-gradient(135deg, #ff75b7, #fed761);
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
   transition:
@@ -21,12 +25,6 @@ const StyledLink = styled.a`
   &:hover {
     transform: translateY(-1px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
-  }
-
-  img {
-    display: block;
-    height: 39px;
-    width: auto;
   }
 `;
 
@@ -46,8 +44,8 @@ export const OpenInToDiagram = () => {
   };
 
   return (
-    <StyledLink href={href} target="_blank" onClick={handleClick} title="Open in ToDiagram">
-      <img src={BUTTON_IMAGE} alt="Open in ToDiagram" width={184} height={39} loading="lazy" />
+    <StyledLink href={href} target="_blank" onClick={handleClick} title="将当前数据发送到 ToDiagram 并打开">
+      在 ToDiagram 中打开
     </StyledLink>
   );
 };

@@ -17,7 +17,7 @@ export const FAQ = () => {
         mb={60}
         ta="center"
       >
-        Frequently Asked Questions
+        常见问题
       </Title>
       <Accordion
         variant="separated"

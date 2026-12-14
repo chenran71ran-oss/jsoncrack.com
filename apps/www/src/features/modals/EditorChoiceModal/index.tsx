@@ -177,24 +177,24 @@ export const EditorChoiceModal = () => {
       {/* Focus lands on the card, not the button, so nothing shows a ring on open. */}
       <StyledCard tabIndex={-1} data-autofocus>
         <img src={TODIAGRAM_LOGO} alt="" width={44} height={44} />
-        <StyledEyebrow>From the makers of JSON Crack</StyledEyebrow>
-        <StyledTitle>Meet ToDiagram</StyledTitle>
+        <StyledEyebrow>由 JSON Crack 团队开发</StyledEyebrow>
+        <StyledTitle>了解 ToDiagram</StyledTitle>
         <StyledText>
-          Turn JSON, YAML, CSV and XML into clear diagrams you can edit, search and export.
+          将 JSON、YAML、CSV 和 XML 转换为可编辑、搜索和导出的图表。
         </StyledText>
         <StyledOpenLink href={OPEN_URL} target="_blank" rel="noopener" onClick={handleOpen}>
-          Open ToDiagram
+          打开 ToDiagram
           <LuArrowRight size={17} strokeWidth={2.6} aria-hidden />
         </StyledOpenLink>
         <StyledStayButton type="button" onClick={handleDismiss}>
-          Continue with JSON Crack
+          继续使用 JSON Crack
         </StyledStayButton>
         <StyledPrivacyLink
           href="https://todiagram.com/legal/privacy?utm_source=jsoncrack&utm_medium=promotion_modal"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Privacy Policy
+          隐私政策
         </StyledPrivacyLink>
       </StyledCard>
     </Modal>

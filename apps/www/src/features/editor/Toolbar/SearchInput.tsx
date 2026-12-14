@@ -61,7 +61,7 @@ export const SearchInput = ({ onClose }: SearchInputProps) => {
         flex={1}
         value={value}
         onChange={e => setValue(e.currentTarget.value)}
-        placeholder="Search nodes"
+        placeholder="搜索节点"
         autoComplete="off"
         autoCorrect="off"
         spellCheck={false}
@@ -76,12 +76,12 @@ export const SearchInput = ({ onClose }: SearchInputProps) => {
       />
       {hasValue && (
         <Counter $none={noResults}>
-          {noResults ? "No matches" : `${selectedNode + 1} / ${nodeCount}`}
+          {noResults ? "无匹配项" : `${selectedNode + 1} / ${nodeCount}`}
         </Counter>
       )}
-      <Tooltip label="Previous (⇧⏎)" position="top" withArrow openDelay={500}>
+      <Tooltip label="上一个 (⇧⏎)" position="top" withArrow openDelay={500}>
         <ActionIcon
-          aria-label="previous match"
+          aria-label="上一个匹配项"
           size="sm"
           radius="sm"
           variant="subtle"
@@ -92,9 +92,9 @@ export const SearchInput = ({ onClose }: SearchInputProps) => {
           <LuChevronUp size={14} />
         </ActionIcon>
       </Tooltip>
-      <Tooltip label="Next (⏎)" position="top" withArrow openDelay={500}>
+      <Tooltip label="下一个 (⏎)" position="top" withArrow openDelay={500}>
         <ActionIcon
-          aria-label="next match"
+          aria-label="下一个匹配项"
           size="sm"
           radius="sm"
           variant="subtle"
@@ -105,9 +105,9 @@ export const SearchInput = ({ onClose }: SearchInputProps) => {
           <LuChevronDown size={14} />
         </ActionIcon>
       </Tooltip>
-      <Tooltip label="Close (Esc)" position="top" withArrow openDelay={500}>
+      <Tooltip label="关闭 (Esc)" position="top" withArrow openDelay={500}>
         <ActionIcon
-          aria-label="close search"
+          aria-label="关闭搜索"
           size="sm"
           radius="sm"
           variant="subtle"

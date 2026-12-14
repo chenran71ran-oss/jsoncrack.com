@@ -116,7 +116,7 @@ export const HeroSection = ({ stars = 0 }) => {
                 stars > 0 && (
                   <Flex ml="sm" c="dimmed" align="center" gap="4">
                     <FaStar />
-                    {stars.toLocaleString("en-US")}
+                    {stars.toLocaleString("zh-CN")}
                   </Flex>
                 )
               }
@@ -125,10 +125,9 @@ export const HeroSection = ({ stars = 0 }) => {
             </Button>
           </Link>
 
-          <StyledHeroTitle>Visualize JSON into interactive graphs</StyledHeroTitle>
+          <StyledHeroTitle>把 JSON 变成交互图</StyledHeroTitle>
           <StyledHeroText>
-            The best online JSON viewer to <strong>visualize</strong>, <strong>format</strong> and{" "}
-            <strong>explore</strong>.
+            粘贴数据，实时查看结构。在线<strong>格式化</strong>、<strong>查询</strong>和<strong>校验</strong> JSON。
           </StyledHeroText>
 
           <Flex gap="xs" wrap="wrap" justify="center" hiddenFrom="xs">
@@ -142,7 +141,7 @@ export const HeroSection = ({ stars = 0 }) => {
               fw="500"
               mt="sm"
             >
-              Go to Editor
+              打开编辑器
             </Button>
           </Flex>
           <Flex gap="lg" wrap="wrap" justify="center" visibleFrom="xs">
@@ -155,7 +154,7 @@ export const HeroSection = ({ stars = 0 }) => {
               rightSection={<FaChevronRight />}
               mt="sm"
             >
-              Go to Editor
+              打开编辑器
             </Button>
           </Flex>
         </Stack>
