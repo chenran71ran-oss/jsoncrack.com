@@ -6,7 +6,6 @@ import useConfig from "../../store/useConfig";
 import useFile from "../../store/useFile";
 
 loader.config({
-  "vs/nls": { availableLanguages: { "*": "zh-cn" } },
   paths: {
     vs: "https://unpkg.com/monaco-editor@0.55.1/min/vs",
   },
